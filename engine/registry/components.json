@@ -1,0 +1,24 @@
+{
+  "navigation": {
+    "name": "Navigation Minimal",
+    "dependencies": ["lucide-react"],
+    "files": [
+      {
+        "name": "nav-minimal.tsx",
+        "path": "components/ui/nav-minimal.tsx",
+        "content": "\"use client\";\n\nimport React from 'react';\nimport { Search } from 'lucide-react';\n\nexport function NavMinimal() {\n  return (\n    <nav className=\"flex items-center justify-between px-6 py-4 border border-foreground/10\">\n      <span className=\"text-sm font-light tracking-[0.3em] uppercase\">Lighten</span>\n      <div className=\"flex items-center gap-4\">\n        <Search className=\"w-4 h-4 text-foreground/40\" />\n        <button className=\"px-4 py-1.5 bg-foreground text-background text-[10px] font-medium uppercase rounded-full\">Sign In</button>\n      </div>\n    </nav>\n  );\n}"
+      }
+    ]
+  },
+  "stat-card": {
+    "name": "Stat Card Analytics",
+    "dependencies": ["lucide-react"],
+    "files": [
+      {
+        "name": "stat-card.tsx",
+        "path": "components/ui/stat-card.tsx",
+        "content": "\"use client\";\n\nimport { TrendingUp, Users } from \"lucide-react\";\n\nexport function StatCard({ title, value, change }) {\n  return (\n    <div className=\"border border-foreground/10 bg-background p-6 rounded-xl\">\n      <div className=\"flex items-center justify-between mb-4\">\n        <span className=\"text-[10px] font-medium tracking-[0.2em] uppercase text-foreground/40\">{title}</span>\n        <Users className=\"w-4 h-4 text-foreground/20\" />\n      </div>\n      <span className=\"text-3xl font-light tracking-tight\">{value}</span>\n      <div className=\"text-[10px] text-green-500 mt-1\">{change} vs last month</div>\n    </div>\n  );\n}"
+      }
+    ]
+  }
+}
